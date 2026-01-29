@@ -1,2 +1,6 @@
 TC01 - Login Valido
 TC02 - Login Invalido
+TC03 - Email valido
+TC04 - Email invalido
+TC05 - Contraseña valida
+TC06 - Contraseña valida
