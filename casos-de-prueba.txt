@@ -1,5 +1,9 @@
 TC01 - Login Valido
 TC02 - Login Invalido
-TC03 - Recuperar contraseña
-TC04 - Login - Logout
-TC05 - Finalizar compra
+TC03 - Email valido
+TC04 - Email invalido
+TC05 - Contraseña valida
+TC06 - Contraseña valida
+TC07 - Recuperar contraseña
+TC08 - Login - Logout
+TC09 - Finalizar compra
